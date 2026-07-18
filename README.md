@@ -83,7 +83,7 @@ python main.py
 
 ### View Books
 
-![View Books](screenshots/view_books.png)
+![View Books](screenshots/view_book.png)
 
 ### Search by Title
 
